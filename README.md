@@ -2,9 +2,9 @@
 
 # Hola, soy Diego Markiewicz 👋
 
-Soy desarrollador de software en Argentina y dirijo **[RA Software](https://www.rasoftware.com.ar/)**. Hago aplicaciones para bomberos voluntarios, comercios e instituciones. También trabajo en software de salud y, cuando programo juegos, me gusta que se reconozcan las calles del barrio.
+Soy desarrollador de software en Argentina. Dirijo **[RA Software](https://www.rasoftware.com.ar/)** y en **AKAROMSOFT** desarrollo **[IntelligentID](https://intelligentid.online/)** para internación domiciliaria. También hago aplicaciones para bomberos y comercios, y videojuegos donde se reconocen las calles del barrio.
 
-[**LinkedIn**](https://www.linkedin.com/in/diego-sebastian-markiewicz/) · [**Escribime**](mailto:hola@rasoftware.com.ar) · [**Más enlaces**](https://linktr.ee/diego.markiewicz)
+[**LinkedIn**](https://www.linkedin.com/in/diego-sebastian-markiewicz/) · [**Instagram**](https://www.instagram.com/diego_polaco_m/) · [**X**](https://x.com/Diego_Polaco_) · [**Linktree**](https://linktr.ee/diego.markiewicz) · [**Escribime**](mailto:hola@rasoftware.com.ar)
 
 ![PHP](assets/stack/php.svg) ![TypeScript](assets/stack/typescript.svg) ![React](assets/stack/react.svg) ![Python](assets/stack/python.svg) ![MySQL](assets/stack/mysql.svg) ![Android](assets/stack/android.svg) ![Three.js](assets/stack/threedotjs.svg) ![Godot](assets/stack/godotengine.svg)
 
@@ -37,9 +37,9 @@ En [**RA Sim**](https://sim.rasoftware.com.ar/) modelo cómo se mueve el agua po
 
 <a href="https://www.rasoftware.com.ar/ventas/"><img src="assets/tuskabanias.svg" alt="" width="24" align="absmiddle"> <strong>TusKabanias</strong></a> · Calendario de reservas para alojamientos, con historial de huéspedes y control de fechas superpuestas.
 
-## Salud y automatización
+## AKAROMSOFT · Salud y automatización
 
-En **[IntelligentID](https://intelligentid.online/)** trabajo en el sistema de internación domiciliaria, la app para profesionales y la API que sincroniza las visitas registradas sin conexión.
+En **[IntelligentID](https://intelligentid.online/)** trabajo en el sistema web, la app para profesionales y la API que sincroniza las visitas registradas sin conexión.
 
 - **IntelligentEvo** e **Intelligent Vision** · Registro de evoluciones clínicas y digitalización de planillas manuscritas con IA.
 - **Tablero BI** e **integraciones con Activia** · Informes de gestión y validación de prestaciones médicas.
