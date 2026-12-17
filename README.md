@@ -1,27 +1,60 @@
-### Hola 👋 Mi nombre es Diego Markiewicz
-![header](head.jpg)
-- 🔭 Actualmente estoy desarrollando software para una empresa full time , tambien hago trabajos freelance.:boom:
+[![Mi escritorio con mate y una compu retro frente a un cuartel y un mapa 3D al atardecer](assets/portada.webp)](https://www.rasoftware.com.ar/)
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/diego_polaco_m) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/diego_polaco_m) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/diego-sebastian-markiewicz) 
+# Hola, soy Diego Markiewicz 👋
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Bulma](https://img.shields.io/badge/bulma-00D0B1?style=for-the-badge&logo=bulma&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Gulp](https://img.shields.io/badge/GULP-%23CF4647.svg?style=for-the-badge&logo=gulp&logoColor=white) ![Joomla](https://img.shields.io/badge/joomla-%235091CD.svg?style=for-the-badge&logo=joomla&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Proto.io](https://img.shields.io/badge/Proto.io-161637?style=for-the-badge&logo=proto.io&logoColor=00e5ff) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=dieghard&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=dieghard&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=dieghard&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Soy desarrollador de software en Argentina y dirijo **[RA Software](https://www.rasoftware.com.ar/)**. Hago aplicaciones para bomberos voluntarios, comercios e instituciones. También trabajo en software de salud y, cuando programo juegos, me gusta que se reconozcan las calles del barrio.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=dieghard&theme=radical&no-frame=true&no-bg=false&margin-w=4)
+[**LinkedIn**](https://www.linkedin.com/in/diego-sebastian-markiewicz/) · [**Escribime**](mailto:hola@rasoftware.com.ar) · [**Más enlaces**](https://linktr.ee/diego.markiewicz)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+![PHP](assets/stack/php.svg) ![TypeScript](assets/stack/typescript.svg) ![React](assets/stack/react.svg) ![Python](assets/stack/python.svg) ![MySQL](assets/stack/mysql.svg) ![Android](assets/stack/android.svg) ![Three.js](assets/stack/threedotjs.svg) ![Godot](assets/stack/godotengine.svg)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=dieghard&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## Un pueblo, dos proyectos
 
----
-[![](https://visitcount.itsvg.in/api?id=dieghard&icon=7&color=0)](https://visitcount.itsvg.in)
+En [**RA Sim**](https://sim.rasoftware.com.ar/) modelo cómo se mueve el agua por las calles de General Levalle, Córdoba, cuando llueve. En [**Purificando a los Tiros**](https://purificandoalostiros.rasoftware.com.ar/) convertí el lago, la estación y la plaza del mismo pueblo en escenarios de un juego que controlás con las manos frente a la cámara.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://sim.rasoftware.com.ar/demo.php"><img src="assets/levalle.webp" width="100%" alt="Vista aérea del centro de General Levalle en RA Sim"><br><strong>Ver demo 3D</strong></a></td>
+<td width="50%" align="center"><a href="https://purificandoalostiros.rasoftware.com.ar/"><img src="assets/lago.webp" width="100%" alt="La costanera del lago San Agustín de noche en el juego"><br><strong>Jugar ahora</strong></a></td>
+</tr>
+</table>
+
+## Aplicaciones que desarrollo
+
+<a href="https://rcd.rasoftware.com.ar/"><img src="assets/rcd.png" alt="" width="24" align="absmiddle"> <strong>Rojo Cero Digital</strong></a> · Alertas, asistencia y partes de emergencia para cuarteles de bomberos voluntarios.
+
+<a href="https://notamente.rasoftware.com.ar/"><img src="assets/notamente.png" alt="" width="24" align="absmiddle"> <strong>Notamente</strong></a> · Notas, agenda y finanzas personales. Podés capturar ideas sin conexión y guardar páginas con la [extensión de Chrome](https://chromewebstore.google.com/detail/notamente-%C2%B7-enlaces-y-com/ehhejokapmdbfkcejlimcnaecgcdgmii).
+
+<a href="https://gymbro.rasoftware.com.ar/es/"><img src="assets/gymbro.png" alt="" width="24" align="absmiddle"> <strong>GymBro</strong></a> · Armá tu rutina, anotá series y cargas, y seguí tu progreso incluso sin señal en el gimnasio.
+
+<a href="https://stockra.rasoftware.com.ar/"><img src="assets/stock-ra-mark.svg" alt="" width="24" align="absmiddle"> <strong>Stock RA</strong></a> · Ventas, caja y stock por talle, color y sucursal para locales de ropa.
+
+<a href="https://stockflow.rasoftware.com.ar/"><img src="assets/stockflow.png" alt="" width="24" align="absmiddle"> <strong>StockFlow RA</strong></a> · Inventario, cambios masivos de precios y cuentas corrientes para ferreterías y otros comercios.
+
+<a href="https://www.rasoftware.com.ar/concesionarias.html"><img src="assets/concesionarias.png" alt="" width="24" align="absmiddle"> <strong>Concesionarias Cloud</strong></a> · Las agencias registran ventas y permutas, generan boletos de compraventa y siguen los cobros.
+
+<a href="https://www.rasoftware.com.ar/biblioteca/"><img src="assets/biblioteca-cloud.svg" alt="" width="24" align="absmiddle"> <strong>Biblioteca Cloud</strong></a> · Gestión de socios, cuotas y recibos. Cada socio puede consultar sus comprobantes desde el portal.
+
+<a href="https://www.rasoftware.com.ar/ventas/"><img src="assets/tuskabanias.svg" alt="" width="24" align="absmiddle"> <strong>TusKabanias</strong></a> · Calendario de reservas para alojamientos, con historial de huéspedes y control de fechas superpuestas.
+
+## Salud y automatización
+
+En **[IntelligentID](https://intelligentid.online/)** trabajo en el sistema de internación domiciliaria, la app para profesionales y la API que sincroniza las visitas registradas sin conexión.
+
+- **IntelligentEvo** e **Intelligent Vision** · Registro de evoluciones clínicas y digitalización de planillas manuscritas con IA.
+- **Tablero BI** e **integraciones con Activia** · Informes de gestión y validación de prestaciones médicas.
+- **Panel Akarom**, **Softy** y **Pati** · Soporte técnico, seguimiento de consultas y automatización de tareas administrativas.
+
+## En desarrollo
+
+- **TOSMUER** · Un *beat ’em up* de terror rioplatense hecho en Godot. El Tano y La Ruli recorren la avenida Constituyentes en modo individual o cooperativo.
+- **[RA Sim](https://sim.rasoftware.com.ar/novedades.php)** · Estoy probando cómo integrar reconstrucciones de vuelos de dron al mapa y cómo representar los desagües pluviales.
+- **RA Management** · La herramienta que uso en RA Software para organizar clientes, vencimientos y facturación.
+
+## Código público
+
+- [**VideoClub Sandy**](https://github.com/dieghard/videogame_videoclub) · Un simulador inspirado en un videoclub familiar de Villa Maipú, de cuando alquilábamos películas en VHS.
+- [**C64 Green Die Old School**](https://github.com/dieghard/vscode-theme-c64-green-die-oldschool) · Un tema para VS Code con el verde de los viejos monitores de fósforo.
+- [**Autobomba**](https://github.com/dieghard/juegobomberos) · Incliná el celular para esquivar el fuego con el giroscopio.
+- [**Caballo Mágico**](https://github.com/dieghard/Caballito_Magico) · Una animación en p5.js que dibuja nombres con partículas y sonido.
+- [**MatPel**](https://github.com/dieghard/matpel) · Registro del paso de camiones con materiales peligrosos para una brigada de bomberos.
