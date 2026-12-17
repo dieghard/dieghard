@@ -4,7 +4,7 @@
 
 Soy desarrollador de software en Argentina. Dirijo **[RA Software](https://www.rasoftware.com.ar/)** y en **AKAROMSOFT** desarrollo **[IntelligentID](https://intelligentid.online/)** para internación domiciliaria. También hago aplicaciones para bomberos y comercios, y videojuegos donde se reconocen las calles del barrio.
 
-[**LinkedIn**](https://www.linkedin.com/in/diego-sebastian-markiewicz/) · [**Instagram**](https://www.instagram.com/diego_polaco_m/) · [**X**](https://x.com/Diego_Polaco_) · [**Linktree**](https://linktr.ee/diego.markiewicz) · [**Escribime**](mailto:hola@rasoftware.com.ar)
+[**LinkedIn**](https://www.linkedin.com/in/diego-sebastian-markiewicz/) · [**Instagram**](https://www.instagram.com/diego_polaco_m/) · [**X**](https://x.com/DiegoM1033005) · [**Linktree**](https://linktr.ee/diego.markiewicz) · [**Escribime**](mailto:hola@rasoftware.com.ar)
 
 ![PHP](assets/stack/php.svg) ![TypeScript](assets/stack/typescript.svg) ![React](assets/stack/react.svg) ![Python](assets/stack/python.svg) ![MySQL](assets/stack/mysql.svg) ![Android](assets/stack/android.svg) ![Three.js](assets/stack/threedotjs.svg) ![Godot](assets/stack/godotengine.svg)
 
